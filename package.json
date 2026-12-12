@@ -9,7 +9,7 @@
   "engines": {
     "node": ">=18"
   },
-  "author": "Dhanka Shenak",
+  "author": "Dhanka Shenal",
   "license": "MIT",
   "dependencies": {
     "@hapi/boom": "^10.0.1",
